@@ -21,7 +21,7 @@ export const signupUser=async(req,res)=>{
             email,
             password:hashPassword
         })
-        res.json({message:"user registeredn successfully"})
+        res.json({message:"user registered successfully"})
 
 
 
